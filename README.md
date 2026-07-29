@@ -10,7 +10,6 @@
 | `t89c.f90` | Tsyganenko 1989c (T89c) 磁层经验模型，包含环电流、尾电流、闭合电流、Chapman-Ferraro 电流等模块 |
 | `demo.f90` | 演示程序，包含 4 个典型测试场景和 Kp 指数对比 |
 | `README.md` | 项目说明文档（本文件） |
-| `.gitignore` | Git 忽略规则 |
 
 ## 功能特点
 
